@@ -31,6 +31,40 @@ Description: 分屏，不必太复杂，一切从简即可。
 Author: be-huge
 Name: floatingView
 
+Package: com.minis.cclighttime
+Version: 0.1.18
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 244
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/自动锁定cc模块_0.1.18-r1_Rootless.deb
+Size: 48554
+MD5sum: f664ac7c9d5885487f96d3bc0965dc25
+SHA1: 9f4414139be27690d84825fe035acbb52ca203ce
+SHA256: 2efed042e72bd58a210cf48d0d248976e193564aba41d7664436f0b962d691d7
+Section: Control Center (Modules)
+Description: 自定义多少时间锁屏控制中心模块
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/cclighttime-rootHide-fix/CCLightTime/art/package-icon-512.png
+Name: 自动锁定cc模块
+
+Package: com.minis.cclighttime
+Version: 0.1.18+roothide.1
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 244
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/自动锁定cc模块_0.1.18-r1_RootHide.deb
+Size: 48332
+MD5sum: dcef27b8371b105b802575e3adf0a937
+SHA1: d7b2c701370b6f773485606b359c5f91d84f4ca3
+SHA256: 7337e40873bd9c758361d44ecf419d4711314cf4f7f925d4e7a2834f251d44a7
+Section: Control Center (Modules)
+Description: 自定义多少时间锁屏控制中心模块
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/cclighttime-rootHide-fix/CCLightTime/art/package-icon-512.png
+Name: 自动锁定cc模块
+
 Package: com.netskao.batterycycletime
 Version: 0.2.2-4
 Architecture: iphoneos-arm64
