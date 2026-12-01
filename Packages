@@ -31,6 +31,46 @@ Description: 分屏，不必太复杂，一切从简即可。
 Author: be-huge
 Name: floatingView
 
+Package: com.netskao.batterycycletime
+Version: 0.2.2-4
+Architecture: iphoneos-arm64
+Maintainer: Huayuarc
+Installed-Size: 368
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/电池周期-屏幕使用情况统计_0.2.2-4_rootless.deb
+Size: 32268
+MD5sum: 5ac17dd244800ade0bc9829a2b8db821
+SHA1: 8a500990a9f85f48ac92fc1c6a9ba3ad024f168c
+SHA256: 389c30c2629bd65487db985fc93e790b6db67c9609c60702b9a718eb2426c9e2
+Section: Tweaks
+Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
+ 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
+ 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
+ 插电即冻结本轮数值，拔线后重新开始统计。
+Author: NetSkao
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+Name: 电池周期-屏幕使用情况统计
+
+Package: com.netskao.batterycycletime
+Version: 0.2.2-4+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Huayuarc
+Installed-Size: 368
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/电池周期-屏幕使用情况统计_0.2.2-4_roothide.deb
+Size: 32184
+MD5sum: cc78fe8322bc88b321944e73d159853b
+SHA1: 7a0369616e016408f2335461b334926a5272e362
+SHA256: 9040b36a9df5281a89a41148b8cf0c761bbb01e55a054c8c5ba2524f24427cab
+Section: Tweaks
+Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
+ 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
+ 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
+ 插电即冻结本轮数值，拔线后重新开始统计。
+Author: NetSkao
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+Name: 电池周期-屏幕使用情况统计
+
 Package: com.netskao.perfectgrabber
 Version: 1.1-7+roothide33
 Architecture: iphoneos-arm64e
@@ -68,21 +108,6 @@ Sileodepiction: https://ntonia-ios.github.io/depictions/com.ntonia.repo.info.jso
 
 Package: com.ntonia.stayshot-edit
 Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64.deb
-Size: 43900
-MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
-SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
-SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
-Section: 美化插件
-Description: 网友趁热拿铁的素材
-Author: Ntonia
-Name: StayShot Edit-网友素材
-
-Package: com.ntonia.stayshot-edit
-Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: Ntonia
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -96,21 +121,20 @@ Description: 网友趁热拿铁的素材
 Author: Ntonia
 Name: StayShot Edit-网友素材
 
-Package: com.ntonia.stayshot-sucai
+Package: com.ntonia.stayshot-edit
 Version: 1.0.0
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: Ntonia
 Depends: mobilesubstrate, firmware (>= 15.0)
-Replaces: com.susudear.stayshot.markup,com.susudear.susuocr,com.susudear.stayshot.long-screenshot,com.susudear.stayshot,com.ntonia.stayshot-edit
-Filename: debs/StayShot-中文大字素材-arm64e.deb
-Size: 63220
-MD5sum: b0cf244dba4adac06e357c8a53269304
-SHA1: 7356221810ca17c7ce690b9c24b032c9bae7a210
-SHA256: 2ea25115620cfe8ece5ea086ec7ebb0eba3f14d8fc4e62b67e06d30613bbbe6b
+Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64.deb
+Size: 43900
+MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
+SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
+SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
 Section: 美化插件
-Description: 航·中文大字素材
+Description: 网友趁热拿铁的素材
 Author: Ntonia
-Name: StayShot-中文大字素材
+Name: StayShot Edit-网友素材
 
 Package: com.ntonia.stayshot-sucai
 Version: 1.0.0
@@ -123,6 +147,22 @@ Size: 63292
 MD5sum: 0bce02b3dd33b3fcf0061b28dd8d926e
 SHA1: 60fdd8f0eee67d2b30d878e5df243edb9fd54c60
 SHA256: a10dd71467b4e3456aba9c3e8b88b5182f4e058b88051b10884cd89e80b56e7c
+Section: 美化插件
+Description: 航·中文大字素材
+Author: Ntonia
+Name: StayShot-中文大字素材
+
+Package: com.ntonia.stayshot-sucai
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Replaces: com.susudear.stayshot.markup,com.susudear.susuocr,com.susudear.stayshot.long-screenshot,com.susudear.stayshot,com.ntonia.stayshot-edit
+Filename: debs/StayShot-中文大字素材-arm64e.deb
+Size: 63220
+MD5sum: b0cf244dba4adac06e357c8a53269304
+SHA1: 7356221810ca17c7ce690b9c24b032c9bae7a210
+SHA256: 2ea25115620cfe8ece5ea086ec7ebb0eba3f14d8fc4e62b67e06d30613bbbe6b
 Section: 美化插件
 Description: 航·中文大字素材
 Author: Ntonia
