@@ -105,6 +105,46 @@ Author: NetSkao
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
 Name: 电池周期-屏幕使用情况统计
 
+Package: com.netskao.batterycycletime
+Version: 0.2.2-6
+Architecture: iphoneos-arm64
+Maintainer: Huayuarc
+Installed-Size: 404
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/电池周期-屏幕使用情况统计_0.2.2-6_rootless.deb
+Size: 38504
+MD5sum: d93da6bae5565a5ed8a6db2722a8ce85
+SHA1: b2ad51f59550d3a2ebeb0c15d34e9fa664e02988
+SHA256: 6ad75e72d35b001100c729f27afca4744e1b6d0ebec4bd721816335a6c36d291
+Section: Tweaks
+Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
+ 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
+ 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
+ 插电即冻结本轮数值，拔线后重新开始统计。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+Name: 电池周期-屏幕使用情况统计
+
+Package: com.netskao.batterycycletime
+Version: 0.2.2-6+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Huayuarc
+Installed-Size: 404
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/电池周期-屏幕使用情况统计_0.2.2-6_roothide.deb
+Size: 38464
+MD5sum: 2fba78752e1696c7fea61f85b7b0539e
+SHA1: c2931ace71d47dff9b047d55edfce9331b58ae1e
+SHA256: 705e0e0fbccb5697074fa4090e734b1373aef75d70df833214ea61c31bf7762f
+Section: Tweaks
+Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
+ 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
+ 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
+ 插电即冻结本轮数值，拔线后重新开始统计。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+Name: 电池周期-屏幕使用情况统计
+
 Package: com.netskao.perfectgrabber
 Version: 1.1-7+roothide33
 Architecture: iphoneos-arm64e
