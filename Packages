@@ -112,6 +112,42 @@ Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
 Name: 电池周期-屏幕使用情况统计
 
+Package: com.netskao.perfectgrabber
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/Ntonia-GameCard_2.0_rootless.deb
+Size: 228752
+MD5sum: 132516a5bad0473d9a435540cfa47a63
+SHA1: 3acd92db5ec99dc4ae6eb0c8f58a5612b686ec92
+SHA256: 080b8467b72e2ec76b78b18d809ddc96d695dffa295102fc90ace5df89e62c58
+Section: Tweaks
+Description: 在游戏横屏状态下即可呼出
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Name: Ntonia-游戏便捷信息卡片
+Sileodepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/depiction/depiction.json
+
+Package: com.netskao.perfectgrabber
+Version: 2.0+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/Ntonia-GameCard_2.0_roothide.deb
+Size: 365910
+MD5sum: 6414b513ce31992d1899d1940c0a74d7
+SHA1: deb97bceaaefd41ccf18c46ae32b36e2628aea3a
+SHA256: a0c628fd6d1768f4478197ca617c33063708211b346ae3220dd6e2851008e2c4
+Section: Tweaks
+Description: 在游戏横屏状态下即可呼出
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Name: Ntonia-游戏便捷信息卡片
+Sileodepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/depiction/depiction.json
+
 Package: com.ntonia.repo.info
 Version: 1.0.0
 Architecture: all
