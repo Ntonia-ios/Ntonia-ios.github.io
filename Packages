@@ -15,23 +15,6 @@ Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/cclighttime-rootHide-fix/CCLightTime/art/package-icon-512.png
 Name: 自动锁定cc模块
 
-Package: com.minis.cclighttime
-Version: 0.1.19+roothide.1
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 244
-Depends: com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/自动锁定cc模块_0.1.19-r1_RootHide.deb
-Size: 49726
-MD5sum: c05e195a07e16f9ba7b7585ad60d47f7
-SHA1: d7ccfec511db017ca4e250a147586fd9d4c31f17
-SHA256: a1fa57e46f11de1d9ba3f037e1161fb14cc2a301c44fdc8c7f3e5dfc01715353
-Section: Control Center (Modules)
-Description: 自定义多少时间锁屏控制中心模块
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/cclighttime-rootHide-fix/CCLightTime/art/package-icon-512.png
-Name: 自动锁定cc模块
-
 Package: com.netskao.batterycycletime
 Version: 0.2.2-4
 Architecture: iphoneos-arm64
