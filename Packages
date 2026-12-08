@@ -1,3 +1,37 @@
+Package: com.brkr1.tweaks.betterccvpn
+Version: 3.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 556
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/VPN-Switch_3.0_RootHide.deb
+Size: 265818
+MD5sum: a23302d0a7fbeff09a344f5475871f19
+SHA1: 92a97415b612a4b2760a48a2f03eeffd580d1afe
+SHA256: bcf466563a0499aa72f2f6fb9ada95075a05f88a1ccb513c3d29683fdee7dc83
+Section: Tweaks
+Description: 控制中心 VPN 开关：轻点连接/断开，长按展开列表切换，支持上下滑动与动效。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Name: VPN切换
+
+Package: com.brkr1.tweaks.betterccvpn
+Version: 3.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 556
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/VPN-Switch_3.0_Rootless.deb
+Size: 212138
+MD5sum: f409172767297d8df49dedc0178b6522
+SHA1: e0db9307a5796b9cb890041b06bb34328e7a2541
+SHA256: d0aa3fb814fc189836fdde476ef6aba3332aa64e6019b6d98b33636d6ecbb6af
+Section: Tweaks
+Description: 控制中心 VPN 开关：轻点连接/断开，长按展开列表切换，支持上下滑动与动效。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Name: VPN切换
+
 Package: com.minis.cclighttime
 Version: 0.1.27
 Architecture: iphoneos-arm64
@@ -286,6 +320,40 @@ Size: 207540
 MD5sum: ddec92daeef02845036cd71877e30d5b
 SHA1: 7f7cb0b31d335ff63f356faa9b8d149fbaeefad3
 SHA256: 8600efd068e7197587bebd2740cddb4450d2f516177a11d430a92fbb86325cd5
+Section: Tweaks
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Name: 电池周期
+
+Package: com.netskao.batterycycletime
+Version: 4.4
+Architecture: iphoneos-arm64
+Maintainer: Huayuarc
+Installed-Size: 1460
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/电池周期_4.4_rootless.deb
+Size: 303392
+MD5sum: db0f139809cf1f01bd4fa63ef831a241
+SHA1: ea6207de34e7218b727ece3cb3940dab16e6a771
+SHA256: b0059f5e7a1cc9e27911a2631b1115f06ee0e2ddf735082f8555df49b860cd34
+Section: Tweaks
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Name: 电池周期
+
+Package: com.netskao.batterycycletime
+Version: 4.4+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Huayuarc
+Installed-Size: 1460
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/电池周期_4.4_roothide.deb
+Size: 303992
+MD5sum: e31a66a81f57ae392867810b654bfddd
+SHA1: 99c1d5a5b7ba2c6b7bda51081f4f0c39426066db
+SHA256: 82ee209a74d393dd4efe6df4f433cc049b37954bd5c14f271e1baf8d5682c9a9
 Section: Tweaks
 Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
 Author: Ntonia
