@@ -1,22 +1,5 @@
 Package: com.brkr1.tweaks.betterccvpn
 Version: 3.0
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 556
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/VPN-Switch_3.0_RootHide.deb
-Size: 265818
-MD5sum: a23302d0a7fbeff09a344f5475871f19
-SHA1: 92a97415b612a4b2760a48a2f03eeffd580d1afe
-SHA256: bcf466563a0499aa72f2f6fb9ada95075a05f88a1ccb513c3d29683fdee7dc83
-Section: Tweaks
-Description: 控制中心 VPN 开关：轻点连接/断开，长按展开列表切换，支持上下滑动与动效。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
-Name: VPN切换
-
-Package: com.brkr1.tweaks.betterccvpn
-Version: 3.0
 Architecture: iphoneos-arm64
 Maintainer: Ntonia
 Installed-Size: 556
@@ -26,6 +9,23 @@ Size: 212138
 MD5sum: f409172767297d8df49dedc0178b6522
 SHA1: e0db9307a5796b9cb890041b06bb34328e7a2541
 SHA256: d0aa3fb814fc189836fdde476ef6aba3332aa64e6019b6d98b33636d6ecbb6af
+Section: Tweaks
+Description: 控制中心 VPN 开关：轻点连接/断开，长按展开列表切换，支持上下滑动与动效。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Name: VPN切换
+
+Package: com.brkr1.tweaks.betterccvpn
+Version: 3.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 556
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/VPN-Switch_3.0_RootHide.deb
+Size: 265818
+MD5sum: a23302d0a7fbeff09a344f5475871f19
+SHA1: 92a97415b612a4b2760a48a2f03eeffd580d1afe
+SHA256: bcf466563a0499aa72f2f6fb9ada95075a05f88a1ccb513c3d29683fdee7dc83
 Section: Tweaks
 Description: 控制中心 VPN 开关：轻点连接/断开，长按展开列表切换，支持上下滑动与动效。
 Author: Ntonia
@@ -65,132 +65,6 @@ Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.
 Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
 Name: 自动锁定cc模块
-
-Package: com.netskao.batterycycletime
-Version: 0.2.2-4
-Architecture: iphoneos-arm64
-Maintainer: Huayuarc
-Installed-Size: 368
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/电池周期-屏幕使用情况统计_0.2.2-4_rootless.deb
-Size: 32268
-MD5sum: 5ac17dd244800ade0bc9829a2b8db821
-SHA1: 8a500990a9f85f48ac92fc1c6a9ba3ad024f168c
-SHA256: 389c30c2629bd65487db985fc93e790b6db67c9609c60702b9a718eb2426c9e2
-Section: Tweaks
-Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
- 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
- 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
- 插电即冻结本轮数值，拔线后重新开始统计。
-Author: NetSkao
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
-Name: 电池周期-屏幕使用情况统计
-
-Package: com.netskao.batterycycletime
-Version: 0.2.2-4+roothide
-Architecture: iphoneos-arm64e
-Maintainer: Huayuarc
-Installed-Size: 368
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/电池周期-屏幕使用情况统计_0.2.2-4_roothide.deb
-Size: 32184
-MD5sum: cc78fe8322bc88b321944e73d159853b
-SHA1: 7a0369616e016408f2335461b334926a5272e362
-SHA256: 9040b36a9df5281a89a41148b8cf0c761bbb01e55a054c8c5ba2524f24427cab
-Section: Tweaks
-Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
- 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
- 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
- 插电即冻结本轮数值，拔线后重新开始统计。
-Author: NetSkao
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
-Name: 电池周期-屏幕使用情况统计
-
-Package: com.netskao.batterycycletime
-Version: 0.2.2-6
-Architecture: iphoneos-arm64
-Maintainer: Huayuarc
-Installed-Size: 404
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/电池周期-屏幕使用情况统计_0.2.2-6_rootless.deb
-Size: 38504
-MD5sum: d93da6bae5565a5ed8a6db2722a8ce85
-SHA1: b2ad51f59550d3a2ebeb0c15d34e9fa664e02988
-SHA256: 6ad75e72d35b001100c729f27afca4744e1b6d0ebec4bd721816335a6c36d291
-Section: Tweaks
-Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
- 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
- 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
- 插电即冻结本轮数值，拔线后重新开始统计。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
-Name: 电池周期-屏幕使用情况统计
-
-Package: com.netskao.batterycycletime
-Version: 0.2.2-6+roothide
-Architecture: iphoneos-arm64e
-Maintainer: Huayuarc
-Installed-Size: 404
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/电池周期-屏幕使用情况统计_0.2.2-6_roothide.deb
-Size: 38464
-MD5sum: 2fba78752e1696c7fea61f85b7b0539e
-SHA1: c2931ace71d47dff9b047d55edfce9331b58ae1e
-SHA256: 705e0e0fbccb5697074fa4090e734b1373aef75d70df833214ea61c31bf7762f
-Section: Tweaks
-Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
- 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
- 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
- 插电即冻结本轮数值，拔线后重新开始统计。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
-Name: 电池周期-屏幕使用情况统计
-
-Package: com.netskao.batterycycletime
-Version: 2.1-2
-Architecture: iphoneos-arm64
-Maintainer: Huayuarc
-Installed-Size: 604
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/电池周期_2.1-2_rootless.deb
-Size: 100108
-MD5sum: 43d59d7a19e89e9248171bce223150dc
-SHA1: 17b4fe8aa1eca835c5b97cb1c00210ba13eec987
-SHA256: 62d516e471f979db33e5297edc096f41e35301e6e6e3324d25be455a9acd5ebd
-Section: Tweaks
-Description: 它只干一件事：记下你拔掉充电器以后，手机亮屏多久、息屏多久，哪个应用跑了多久、耗了多少电。
- 什么时候开始：电量充满后拔线开始计时，插回充电器就冻结本轮，下次拔线重新开始。
- 亮屏 / 息屏怎么算：每 5 秒实测一次背光与锁屏状态，页面每秒刷新并把最近几秒补上，所以数字像秒表一样连续跳。
- 应用时间怎么算：按「进程是否存活」累计，不看前台后台，锁屏听歌、后台下载、分屏都算；这段独立于屏幕时间，不从亮屏里扣。
- 耗电怎么算：拔线时的电量百分比减去当前百分比，再乘电池容量。百分比和容量都是系统给的实数，不做估算。
- 每个应用多少电：优先用系统 PowerLog 里本轮的能耗记录；读不到时按应用累计 CPU 时间占全部进程 CPU 时间的比例分摊本轮总耗电。
- 怎么看：横柱条下面是本轮状态；点任意应用行可在「使用时间」和「耗电 % / mAh」之间切换；列表第一行切换按时间 / 按耗电；点「其他进程」看每个进程的时长与耗电排行；点「说明」看统计规则。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
-Name: 电池周期
-
-Package: com.netskao.batterycycletime
-Version: 2.1-2+roothide
-Architecture: iphoneos-arm64e
-Maintainer: Huayuarc
-Installed-Size: 604
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/电池周期_2.1-2_roothide.deb
-Size: 99864
-MD5sum: eaf49537cb5d01abe94f5f6b247b8195
-SHA1: 96ea30194d724e511f0cf6d204be63debc9ff2a4
-SHA256: 831f2530b35d4afbedba9e985fa4da628141ab9f840b2bccd35f2c946d3b1de8
-Section: Tweaks
-Description: 它只干一件事：记下你拔掉充电器以后，手机亮屏多久、息屏多久，哪个应用跑了多久、耗了多少电。
- 什么时候开始：电量充满后拔线开始计时，插回充电器就冻结本轮，下次拔线重新开始。
- 亮屏 / 息屏怎么算：每 5 秒实测一次背光与锁屏状态，页面每秒刷新并把最近几秒补上，所以数字像秒表一样连续跳。
- 应用时间怎么算：按「进程是否存活」累计，不看前台后台，锁屏听歌、后台下载、分屏都算；这段独立于屏幕时间，不从亮屏里扣。
- 耗电怎么算：拔线时的电量百分比减去当前百分比，再乘电池容量。百分比和容量都是系统给的实数，不做估算。
- 每个应用多少电：优先用系统 PowerLog 里本轮的能耗记录；读不到时按应用累计 CPU 时间占全部进程 CPU 时间的比例分摊本轮总耗电。
- 怎么看：横柱条下面是本轮状态；点任意应用行可在「使用时间」和「耗电 % / mAh」之间切换；列表第一行切换按时间 / 按耗电；点「其他进程」看每个进程的时长与耗电排行；点「说明」看统计规则。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
-Name: 电池周期
 
 Package: com.netskao.batterycycletime
 Version: 3.0
@@ -360,6 +234,40 @@ Author: Ntonia
 Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
 Name: 电池周期
 
+Package: com.netskao.batterycycletime
+Name: 电池周期
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Architecture: iphoneos-arm64
+Version: 5.02
+Installed-Size: 1460
+Filename: debs/电池周期_5.02_rootless.deb
+Size: 303316
+MD5sum: 42297abc83976795e2f073e1389fec55
+SHA1: 0f3278e2b61fd1b45e941a5659090655a2830292
+SHA256: 2feb78e3f43e0f4e34ab19f54b71366148d6255c571cb619cc07082a3dca25f9
+
+Package: com.netskao.batterycycletime
+Name: 电池周期
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Architecture: iphoneos-arm64e
+Version: 5.02+roothide
+Installed-Size: 1460
+Filename: debs/电池周期_5.02_roothide.deb
+Size: 303320
+MD5sum: f4140e5d3cf633d83a45a9a6b0e7e46e
+SHA1: a0ad7ca326748f3785215f6b934fde50ca69a99f
+SHA256: a970582f54e74a997e3761cdc66da52977201e22ea0e35ba49a2b54f603bd65c
+
 Package: com.netskao.perfectgrabber
 Version: 2.0
 Architecture: iphoneos-arm64
@@ -450,21 +358,6 @@ Sileodepiction: https://ntonia-ios.github.io/depictions/com.ntonia.repo.info.jso
 
 Package: com.ntonia.stayshot-edit
 Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64e.deb
-Size: 43896
-MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
-SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
-SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
-Section: 美化插件
-Description: 网友趁热拿铁的素材
-Author: Ntonia
-Name: StayShot Edit-网友素材
-
-Package: com.ntonia.stayshot-edit
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Ntonia
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -473,6 +366,21 @@ Size: 43900
 MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
 SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
 SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
+Section: 美化插件
+Description: 网友趁热拿铁的素材
+Author: Ntonia
+Name: StayShot Edit-网友素材
+
+Package: com.ntonia.stayshot-edit
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64e.deb
+Size: 43896
+MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
+SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
+SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
 Section: 美化插件
 Description: 网友趁热拿铁的素材
 Author: Ntonia
@@ -564,24 +472,6 @@ Support: https://github.com/roothide/RootHidePatcher
 
 Package: com.saoqiang.switchart
 Version: 0.1.3-13
-Architecture: iphoneos-arm64e
-Maintainer: Saoqiang
-Installed-Size: 624
-Depends: mobilesubstrate, preferenceloader, roothide, firmware (>= 15.0)
-Filename: debs/骚强越狱开关隐隐根.deb
-Size: 225712
-MD5sum: c5065d71a51b4431262c3c1c9a54f201
-SHA1: 077a7084fbaa2e99561650077aa0a87aa8aa7d3b
-SHA256: 07f1aaa8abd5d0b712ced83869ef73ec6c5ca3e1fae64cc983586ed79d99637c
-Section: Saoqiang-Tweaks
-Description: 全局 UISwitch 双层动态素材
-Author: Saoqiang
-Icon: https://axs66.github.io/pro/icon/switchart.png
-Name: 骚强动态开关
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/switchart/js.json
-
-Package: com.saoqiang.switchart
-Version: 0.1.3-13
 Architecture: iphoneos-arm64
 Maintainer: Saoqiang
 Installed-Size: 1432
@@ -591,6 +481,24 @@ Size: 247284
 MD5sum: 29cd40e61de64d5878f1c711b0dfc5f7
 SHA1: 45af753c074e4294fc5714b59dd71a163285c11c
 SHA256: 02e9f176c2bdb3c0d977cd39087e1849b7e9a5b9eb11ea1f96f8b0aae4fca64e
+Section: Saoqiang-Tweaks
+Description: 全局 UISwitch 双层动态素材
+Author: Saoqiang
+Icon: https://axs66.github.io/pro/icon/switchart.png
+Name: 骚强动态开关
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/switchart/js.json
+
+Package: com.saoqiang.switchart
+Version: 0.1.3-13
+Architecture: iphoneos-arm64e
+Maintainer: Saoqiang
+Installed-Size: 624
+Depends: mobilesubstrate, preferenceloader, roothide, firmware (>= 15.0)
+Filename: debs/骚强越狱开关隐隐根.deb
+Size: 225712
+MD5sum: c5065d71a51b4431262c3c1c9a54f201
+SHA1: 077a7084fbaa2e99561650077aa0a87aa8aa7d3b
+SHA256: 07f1aaa8abd5d0b712ced83869ef73ec6c5ca3e1fae64cc983586ed79d99637c
 Section: Saoqiang-Tweaks
 Description: 全局 UISwitch 双层动态素材
 Author: Saoqiang
