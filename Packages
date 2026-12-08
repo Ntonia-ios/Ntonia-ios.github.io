@@ -326,40 +326,6 @@ Author: Ntonia
 Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
 Name: 电池周期
 
-Package: com.netskao.batterycycletime
-Version: 4.4
-Architecture: iphoneos-arm64
-Maintainer: Huayuarc
-Installed-Size: 1460
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/电池周期_4.4_rootless.deb
-Size: 303392
-MD5sum: db0f139809cf1f01bd4fa63ef831a241
-SHA1: ea6207de34e7218b727ece3cb3940dab16e6a771
-SHA256: b0059f5e7a1cc9e27911a2631b1115f06ee0e2ddf735082f8555df49b860cd34
-Section: Tweaks
-Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
-Author: Ntonia
-Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
-Name: 电池周期
-
-Package: com.netskao.batterycycletime
-Version: 4.4+roothide
-Architecture: iphoneos-arm64e
-Maintainer: Huayuarc
-Installed-Size: 1460
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/电池周期_4.4_roothide.deb
-Size: 303992
-MD5sum: e31a66a81f57ae392867810b654bfddd
-SHA1: 99c1d5a5b7ba2c6b7bda51081f4f0c39426066db
-SHA256: 82ee209a74d393dd4efe6df4f433cc049b37954bd5c14f271e1baf8d5682c9a9
-Section: Tweaks
-Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
-Author: Ntonia
-Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
-Name: 电池周期
-
 Package: com.netskao.perfectgrabber
 Version: 2.0
 Architecture: iphoneos-arm64
