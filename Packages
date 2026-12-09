@@ -32,6 +32,40 @@ MD5sum: 71e451166f140c2b2e3d0f41afdfc3a4
 SHA1: 262ad75965f686bbfa1bbeef16056d4a68483310
 SHA256: dd430a054169ef9652954ae9d85af8c4f3811cb0214a9db1e6cb69293a8fb47c
 
+Package: com.brkr1.tweaks.betterccvpn
+Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64
+Version: 3.6
+Installed-Size: 696
+Filename: debs/VPN切换_3.6_rootless.deb
+Size: 214148
+MD5sum: 978b71479d660dbf922efb1ccf326269
+SHA1: 4a3d5458df1d69bed28935835dd602acea4b1aa0
+SHA256: 39bdf9beebe7a01d1199e5140855f087c1a5154a43ecfe2c0f6f89f88a1c6a94
+
+Package: com.brkr1.tweaks.betterccvpn
+Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64e
+Version: 3.6
+Installed-Size: 696
+Filename: debs/VPN切换_3.6_RootHide.deb
+Size: 291360
+MD5sum: ccaa63191d67a7ce773d802ab871f698
+SHA1: 1c8133315b795916fd0f0fa202fb653b5cc46751
+SHA256: 8293c2b330c98cd1d5f7d2aedfcc12163b1c8095d29d5556193767f3616e2fa0
+
 Package: com.minis.cclighttime
 Version: 0.1.27
 Architecture: iphoneos-arm64
