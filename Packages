@@ -1,38 +1,4 @@
 Package: com.brkr1.tweaks.betterccvpn
-Version: 3.5
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Installed-Size: 728
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/VPN切换_3.5_rootless.deb
-Size: 245424
-MD5sum: a713a372b1b3a9b787820320b8481311
-SHA1: 557af09f04132b157c3fc293af6f20bfdf3e52ac
-SHA256: b4c0f63e08950483fc5144d319dc65132e54157f6b6aa0978b8124a41ae36a49
-Section: Tweaks
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
-Name: VPN切换
-
-Package: com.brkr1.tweaks.betterccvpn
-Version: 3.5
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 728
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/VPN切换_3.5_RootHide.deb
-Size: 322390
-MD5sum: 71e451166f140c2b2e3d0f41afdfc3a4
-SHA1: 262ad75965f686bbfa1bbeef16056d4a68483310
-SHA256: dd430a054169ef9652954ae9d85af8c4f3811cb0214a9db1e6cb69293a8fb47c
-Section: Tweaks
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
-Name: VPN切换
-
-Package: com.brkr1.tweaks.betterccvpn
 Version: 3.6
 Architecture: iphoneos-arm64
 Maintainer: Ntonia
