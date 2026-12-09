@@ -1,3 +1,37 @@
+Package: com.brkr1.tweaks.betterccvpn
+Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64
+Version: 3.5
+Installed-Size: 728
+Filename: debs/VPN切换_3.5_rootless.deb
+Size: 245424
+MD5sum: a713a372b1b3a9b787820320b8481311
+SHA1: 557af09f04132b157c3fc293af6f20bfdf3e52ac
+SHA256: b4c0f63e08950483fc5144d319dc65132e54157f6b6aa0978b8124a41ae36a49
+
+Package: com.brkr1.tweaks.betterccvpn
+Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64e
+Version: 3.5
+Installed-Size: 728
+Filename: debs/VPN切换_3.5_RootHide.deb
+Size: 322390
+MD5sum: 71e451166f140c2b2e3d0f41afdfc3a4
+SHA1: 262ad75965f686bbfa1bbeef16056d4a68483310
+SHA256: dd430a054169ef9652954ae9d85af8c4f3811cb0214a9db1e6cb69293a8fb47c
+
 Package: com.minis.cclighttime
 Version: 0.1.27
 Architecture: iphoneos-arm64
@@ -128,21 +162,6 @@ Sileodepiction: https://ntonia-ios.github.io/depictions/com.ntonia.repo.info.jso
 
 Package: com.ntonia.stayshot-edit
 Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64e.deb
-Size: 43896
-MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
-SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
-SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
-Section: 美化插件
-Description: 网友趁热拿铁的素材
-Author: Ntonia
-Name: StayShot Edit-网友素材
-
-Package: com.ntonia.stayshot-edit
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Ntonia
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -151,6 +170,21 @@ Size: 43900
 MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
 SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
 SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
+Section: 美化插件
+Description: 网友趁热拿铁的素材
+Author: Ntonia
+Name: StayShot Edit-网友素材
+
+Package: com.ntonia.stayshot-edit
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64e.deb
+Size: 43896
+MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
+SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
+SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
 Section: 美化插件
 Description: 网友趁热拿铁的素材
 Author: Ntonia
@@ -242,24 +276,6 @@ Support: https://github.com/roothide/RootHidePatcher
 
 Package: com.saoqiang.switchart
 Version: 0.1.3-13
-Architecture: iphoneos-arm64e
-Maintainer: Saoqiang
-Installed-Size: 624
-Depends: mobilesubstrate, preferenceloader, roothide, firmware (>= 15.0)
-Filename: debs/骚强越狱开关隐隐根.deb
-Size: 225712
-MD5sum: c5065d71a51b4431262c3c1c9a54f201
-SHA1: 077a7084fbaa2e99561650077aa0a87aa8aa7d3b
-SHA256: 07f1aaa8abd5d0b712ced83869ef73ec6c5ca3e1fae64cc983586ed79d99637c
-Section: Saoqiang-Tweaks
-Description: 全局 UISwitch 双层动态素材
-Author: Saoqiang
-Icon: https://axs66.github.io/pro/icon/switchart.png
-Name: 骚强动态开关
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/switchart/js.json
-
-Package: com.saoqiang.switchart
-Version: 0.1.3-13
 Architecture: iphoneos-arm64
 Maintainer: Saoqiang
 Installed-Size: 1432
@@ -269,6 +285,24 @@ Size: 247284
 MD5sum: 29cd40e61de64d5878f1c711b0dfc5f7
 SHA1: 45af753c074e4294fc5714b59dd71a163285c11c
 SHA256: 02e9f176c2bdb3c0d977cd39087e1849b7e9a5b9eb11ea1f96f8b0aae4fca64e
+Section: Saoqiang-Tweaks
+Description: 全局 UISwitch 双层动态素材
+Author: Saoqiang
+Icon: https://axs66.github.io/pro/icon/switchart.png
+Name: 骚强动态开关
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/switchart/js.json
+
+Package: com.saoqiang.switchart
+Version: 0.1.3-13
+Architecture: iphoneos-arm64e
+Maintainer: Saoqiang
+Installed-Size: 624
+Depends: mobilesubstrate, preferenceloader, roothide, firmware (>= 15.0)
+Filename: debs/骚强越狱开关隐隐根.deb
+Size: 225712
+MD5sum: c5065d71a51b4431262c3c1c9a54f201
+SHA1: 077a7084fbaa2e99561650077aa0a87aa8aa7d3b
+SHA256: 07f1aaa8abd5d0b712ced83869ef73ec6c5ca3e1fae64cc983586ed79d99637c
 Section: Saoqiang-Tweaks
 Description: 全局 UISwitch 双层动态素材
 Author: Saoqiang
