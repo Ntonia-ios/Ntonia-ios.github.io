@@ -109,36 +109,36 @@ Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbf
 Name: 电池周期
 
 Package: com.netskao.lockscreenheader
-Name: 锁屏信息隐藏
-Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
-Maintainer: Ntonia
-Author: Ntonia
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Architecture: iphoneos-arm64
 Version: 0.1.4
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
 Installed-Size: 344
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
 Filename: debs/锁屏信息隐藏_0.1.4_Rootless.deb
 Size: 12490
 MD5sum: 58379abea7ddfd2547502082a33d3bf5
 SHA1: a8aa554d6f1fa81ed905afad3d24a801e388eafc
 SHA256: 5faece7810b750d3721a83204b9f2132deb4f670ba8b20b66918692309c93b97
+Section: Tweaks
+Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
+Author: Ntonia
+Name: 锁屏信息隐藏
 
 Package: com.netskao.lockscreenheader
-Name: 锁屏信息隐藏
-Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Architecture: iphoneos-arm64e
 Version: 0.1.4+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
 Installed-Size: 344
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
 Filename: debs/锁屏信息隐藏_0.1.4_RootHide.deb
 Size: 12450
 MD5sum: b1062a6cf5d9cde39ccd864e032b17fe
 SHA1: 899302778fed1b169b50dbba8a27784a97b69fe9
 SHA256: 32db9868c0543451d91ea40aaadead5c3fbb2570a220eec7da2ec1211d7d3e93
+Section: 工具
+Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
+Author: Ntonia
+Name: 锁屏信息隐藏
 
 Package: com.netskao.perfectgrabber
 Version: 3.0
@@ -224,22 +224,6 @@ Name: StayShot Edit-网友素材
 
 Package: com.ntonia.stayshot-sucai
 Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Depends: mobilesubstrate, firmware (>= 15.0)
-Replaces: com.susudear.stayshot.markup,com.susudear.susuocr,com.susudear.stayshot.long-screenshot,com.susudear.stayshot,com.ntonia.stayshot-edit
-Filename: debs/StayShot-中文大字素材-arm64.deb
-Size: 63292
-MD5sum: 0bce02b3dd33b3fcf0061b28dd8d926e
-SHA1: 60fdd8f0eee67d2b30d878e5df243edb9fd54c60
-SHA256: a10dd71467b4e3456aba9c3e8b88b5182f4e058b88051b10884cd89e80b56e7c
-Section: 美化插件
-Description: 航·中文大字素材
-Author: Ntonia
-Name: StayShot-中文大字素材
-
-Package: com.ntonia.stayshot-sucai
-Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: Ntonia
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -249,6 +233,22 @@ Size: 63220
 MD5sum: b0cf244dba4adac06e357c8a53269304
 SHA1: 7356221810ca17c7ce690b9c24b032c9bae7a210
 SHA256: 2ea25115620cfe8ece5ea086ec7ebb0eba3f14d8fc4e62b67e06d30613bbbe6b
+Section: 美化插件
+Description: 航·中文大字素材
+Author: Ntonia
+Name: StayShot-中文大字素材
+
+Package: com.ntonia.stayshot-sucai
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Replaces: com.susudear.stayshot.markup,com.susudear.susuocr,com.susudear.stayshot.long-screenshot,com.susudear.stayshot,com.ntonia.stayshot-edit
+Filename: debs/StayShot-中文大字素材-arm64.deb
+Size: 63292
+MD5sum: 0bce02b3dd33b3fcf0061b28dd8d926e
+SHA1: 60fdd8f0eee67d2b30d878e5df243edb9fd54c60
+SHA256: a10dd71467b4e3456aba9c3e8b88b5182f4e058b88051b10884cd89e80b56e7c
 Section: 美化插件
 Description: 航·中文大字素材
 Author: Ntonia
@@ -307,20 +307,20 @@ Name: RootHide Patcher
 Support: https://github.com/roothide/RootHidePatcher
 
 Package: com.saoqiang.switchart
-Name: 骚强动态开关
-Description: 全局 UISwitch 双层动态素材
-Maintainer: 骚强
-Author: 骚强
-Section: Saoqiang-Tweaks
-Depends: mobilesubstrate, preferenceloader, roothide, firmware (>= 15.0)
-Architecture: iphoneos-arm64e
 Version: 0.1.3-13
+Architecture: iphoneos-arm64e
+Maintainer: 骚强
 Installed-Size: 624
+Depends: mobilesubstrate, preferenceloader, roothide, firmware (>= 15.0)
 Filename: debs/骚强动态开关_roothide.deb
 Size: 225640
 MD5sum: ccbd21f19269697a906d79014671ba67
 SHA1: e5f0e3acbca59212de5af9d09f11330b5dbcb01e
 SHA256: f52b259b7415aeb64d7d04ac6843dc45d97e0997da4c62a3c0a6e19254d27a13
+Section: Saoqiang-Tweaks
+Description: 全局 UISwitch 双层动态素材
+Author: 骚强
+Name: 骚强动态开关
 
 Package: com.simon.ccglow
 Version: 2.0.3
