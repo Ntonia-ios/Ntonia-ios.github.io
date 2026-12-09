@@ -1,36 +1,36 @@
 Package: com.brkr1.tweaks.betterccvpn
-Version: 3.6
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Installed-Size: 696
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/VPN切换_3.6_rootless.deb
-Size: 214148
-MD5sum: 978b71479d660dbf922efb1ccf326269
-SHA1: 4a3d5458df1d69bed28935835dd602acea4b1aa0
-SHA256: 39bdf9beebe7a01d1199e5140855f087c1a5154a43ecfe2c0f6f89f88a1c6a94
-Section: Tweaks
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
 Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Maintainer: Ntonia
+Author: Ntonia
+Section: CC模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64
+Version: 3.6
+Installed-Size: 696
+Filename: debs/VPN切换_3.6_rootless.deb
+Size: 214156
+MD5sum: 78f87fd9da7df8ec90aa27860c1f26f4
+SHA1: 39039eb0797afe361a43dd6092f4d6a76d40a0b0
+SHA256: 559354e03ba857f3b405ccda75e365b75862c747fbeb75652a6ecf9acf645fe8
 
 Package: com.brkr1.tweaks.betterccvpn
-Version: 3.6
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 696
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/VPN切换_3.6_RootHide.deb
-Size: 291360
-MD5sum: ccaa63191d67a7ce773d802ab871f698
-SHA1: 1c8133315b795916fd0f0fa202fb653b5cc46751
-SHA256: 8293c2b330c98cd1d5f7d2aedfcc12163b1c8095d29d5556193767f3616e2fa0
-Section: Tweaks
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
 Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Maintainer: Ntonia
+Author: Ntonia
+Section: CC模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64e
+Version: 3.6
+Installed-Size: 696
+Filename: debs/VPN切换_3.6_RootHide.deb
+Size: 291366
+MD5sum: 9e23bec7da3013dd937cbf6dc00a0658
+SHA1: 2914c92f85b66650e12b1a032da128b2033002cf
+SHA256: 7c10f9c615e8a2bfafebe065b4406f7086003803887b166b7e64d6f9aeb0c9f9
 
 Package: com.minis.cclighttime
 Version: 0.1.27
@@ -101,46 +101,46 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/ccli
 Name: 自动锁定cc模块
 
 Package: com.netskao.batterycycletime
-Version: 5.02
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Installed-Size: 1460
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/电池周期_5.02_rootless.deb
-Size: 303488
-MD5sum: 090183c78ce1b2ffa9a567b21d559fb4
-SHA1: 378a2dfd2cf93fd6b64dc1423dc21176c4756a10
-SHA256: 977cd7522799a405611335aee35bbc44af1808bc44d5056c59f94ed7aea8a682
-Section: Tweaks
+Name: 电池周期
 Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
  .
  新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
  .
  素材不喜欢可自行filza跳转到插件路径更换自己的素材。
+Maintainer: Ntonia
 Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
 Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
-Name: 电池周期
+Architecture: iphoneos-arm64
+Version: 5.02
+Installed-Size: 1460
+Filename: debs/电池周期_5.02_rootless.deb
+Size: 303490
+MD5sum: a62a60fcd70c5d1f98c1ad8d8480fa6f
+SHA1: 74164099b3d2238eacc09bc637fcf372074a03f5
+SHA256: 8cbcba119c5b6fc880965609982cb1922510c1932d96ad36b307d1aa5724929d
 
 Package: com.netskao.batterycycletime
-Version: 5.02+roothide
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 1460
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/电池周期_5.02_roothide.deb
-Size: 303500
-MD5sum: 5c984a306c51398e44582c907fca69c3
-SHA1: 7b1fb83d80ff56a9b4f2821a816411929576997a
-SHA256: c092484fb7bb5a4f241b45347fb4d62613aeb78dccc533253b9e53335ee06c0a
-Section: Tweaks
+Name: 电池周期
 Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
  .
  新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
  .
  素材不喜欢可自行filza跳转到插件路径更换自己的素材。
+Maintainer: Ntonia
 Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
 Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
-Name: 电池周期
+Architecture: iphoneos-arm64e
+Version: 5.02+roothide
+Installed-Size: 1460
+Filename: debs/电池周期_5.02_roothide.deb
+Size: 303498
+MD5sum: 2ca98c92bdd2da5d9830449b107f831b
+SHA1: 880f83a16871bddc90dd156d9c9f2eb4157a0ec1
+SHA256: 454510b8dfe106c63d557c506d6810a5bb125ed4dd7670c4ab5b7f4f9070b0a9
 
 Package: com.netskao.perfectgrabber
 Version: 3.0
@@ -196,21 +196,6 @@ Sileodepiction: https://ntonia-ios.github.io/depictions/com.ntonia.repo.info.jso
 
 Package: com.ntonia.stayshot-edit
 Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64e.deb
-Size: 43896
-MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
-SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
-SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
-Section: 美化插件
-Description: 网友趁热拿铁的素材
-Author: Ntonia
-Name: StayShot Edit-网友素材
-
-Package: com.ntonia.stayshot-edit
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Ntonia
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -219,6 +204,21 @@ Size: 43900
 MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
 SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
 SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
+Section: 美化插件
+Description: 网友趁热拿铁的素材
+Author: Ntonia
+Name: StayShot Edit-网友素材
+
+Package: com.ntonia.stayshot-edit
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64e.deb
+Size: 43896
+MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
+SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
+SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
 Section: 美化插件
 Description: 网友趁热拿铁的素材
 Author: Ntonia
@@ -310,24 +310,6 @@ Support: https://github.com/roothide/RootHidePatcher
 
 Package: com.saoqiang.switchart
 Version: 0.1.3-13
-Architecture: iphoneos-arm64e
-Maintainer: Saoqiang
-Installed-Size: 624
-Depends: mobilesubstrate, preferenceloader, roothide, firmware (>= 15.0)
-Filename: debs/骚强越狱开关隐隐根.deb
-Size: 225712
-MD5sum: c5065d71a51b4431262c3c1c9a54f201
-SHA1: 077a7084fbaa2e99561650077aa0a87aa8aa7d3b
-SHA256: 07f1aaa8abd5d0b712ced83869ef73ec6c5ca3e1fae64cc983586ed79d99637c
-Section: Saoqiang-Tweaks
-Description: 全局 UISwitch 双层动态素材
-Author: Saoqiang
-Icon: https://axs66.github.io/pro/icon/switchart.png
-Name: 骚强动态开关
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/switchart/js.json
-
-Package: com.saoqiang.switchart
-Version: 0.1.3-13
 Architecture: iphoneos-arm64
 Maintainer: Saoqiang
 Installed-Size: 1432
@@ -337,6 +319,24 @@ Size: 247284
 MD5sum: 29cd40e61de64d5878f1c711b0dfc5f7
 SHA1: 45af753c074e4294fc5714b59dd71a163285c11c
 SHA256: 02e9f176c2bdb3c0d977cd39087e1849b7e9a5b9eb11ea1f96f8b0aae4fca64e
+Section: Saoqiang-Tweaks
+Description: 全局 UISwitch 双层动态素材
+Author: Saoqiang
+Icon: https://axs66.github.io/pro/icon/switchart.png
+Name: 骚强动态开关
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/switchart/js.json
+
+Package: com.saoqiang.switchart
+Version: 0.1.3-13
+Architecture: iphoneos-arm64e
+Maintainer: Saoqiang
+Installed-Size: 624
+Depends: mobilesubstrate, preferenceloader, roothide, firmware (>= 15.0)
+Filename: debs/骚强越狱开关隐隐根.deb
+Size: 225712
+MD5sum: c5065d71a51b4431262c3c1c9a54f201
+SHA1: 077a7084fbaa2e99561650077aa0a87aa8aa7d3b
+SHA256: 07f1aaa8abd5d0b712ced83869ef73ec6c5ca3e1fae64cc983586ed79d99637c
 Section: Saoqiang-Tweaks
 Description: 全局 UISwitch 双层动态素材
 Author: Saoqiang
