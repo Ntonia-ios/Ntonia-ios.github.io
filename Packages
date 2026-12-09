@@ -1,36 +1,36 @@
 Package: com.brkr1.tweaks.betterccvpn
-Name: VPN切换
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Maintainer: Ntonia
-Author: Ntonia
-Section: Tweaks
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
-Architecture: iphoneos-arm64
 Version: 3.5
-Installed-Size: 728
-Filename: debs/VPN切换_3.5_rootless.deb
-Size: 245424
-MD5sum: a713a372b1b3a9b787820320b8481311
-SHA1: 557af09f04132b157c3fc293af6f20bfdf3e52ac
-SHA256: b4c0f63e08950483fc5144d319dc65132e54157f6b6aa0978b8124a41ae36a49
-
-Package: com.brkr1.tweaks.betterccvpn
-Name: VPN切换
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Maintainer: Ntonia
-Author: Ntonia
-Section: Tweaks
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
 Architecture: iphoneos-arm64e
-Version: 3.5
+Maintainer: Ntonia
 Installed-Size: 728
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
 Filename: debs/VPN切换_3.5_RootHide.deb
 Size: 322390
 MD5sum: 71e451166f140c2b2e3d0f41afdfc3a4
 SHA1: 262ad75965f686bbfa1bbeef16056d4a68483310
 SHA256: dd430a054169ef9652954ae9d85af8c4f3811cb0214a9db1e6cb69293a8fb47c
+Section: Tweaks
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Name: VPN切换
+
+Package: com.brkr1.tweaks.betterccvpn
+Version: 3.5
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 728
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/VPN切换_3.5_rootless.deb
+Size: 245424
+MD5sum: a713a372b1b3a9b787820320b8481311
+SHA1: 557af09f04132b157c3fc293af6f20bfdf3e52ac
+SHA256: b4c0f63e08950483fc5144d319dc65132e54157f6b6aa0978b8124a41ae36a49
+Section: Tweaks
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Name: VPN切换
 
 Package: com.minis.cclighttime
 Version: 0.1.27
@@ -192,22 +192,6 @@ Name: StayShot Edit-网友素材
 
 Package: com.ntonia.stayshot-sucai
 Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Depends: mobilesubstrate, firmware (>= 15.0)
-Replaces: com.susudear.stayshot.markup,com.susudear.susuocr,com.susudear.stayshot.long-screenshot,com.susudear.stayshot,com.ntonia.stayshot-edit
-Filename: debs/StayShot-中文大字素材-arm64.deb
-Size: 63292
-MD5sum: 0bce02b3dd33b3fcf0061b28dd8d926e
-SHA1: 60fdd8f0eee67d2b30d878e5df243edb9fd54c60
-SHA256: a10dd71467b4e3456aba9c3e8b88b5182f4e058b88051b10884cd89e80b56e7c
-Section: 美化插件
-Description: 航·中文大字素材
-Author: Ntonia
-Name: StayShot-中文大字素材
-
-Package: com.ntonia.stayshot-sucai
-Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: Ntonia
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -217,6 +201,22 @@ Size: 63220
 MD5sum: b0cf244dba4adac06e357c8a53269304
 SHA1: 7356221810ca17c7ce690b9c24b032c9bae7a210
 SHA256: 2ea25115620cfe8ece5ea086ec7ebb0eba3f14d8fc4e62b67e06d30613bbbe6b
+Section: 美化插件
+Description: 航·中文大字素材
+Author: Ntonia
+Name: StayShot-中文大字素材
+
+Package: com.ntonia.stayshot-sucai
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Replaces: com.susudear.stayshot.markup,com.susudear.susuocr,com.susudear.stayshot.long-screenshot,com.susudear.stayshot,com.ntonia.stayshot-edit
+Filename: debs/StayShot-中文大字素材-arm64.deb
+Size: 63292
+MD5sum: 0bce02b3dd33b3fcf0061b28dd8d926e
+SHA1: 60fdd8f0eee67d2b30d878e5df243edb9fd54c60
+SHA256: a10dd71467b4e3456aba9c3e8b88b5182f4e058b88051b10884cd89e80b56e7c
 Section: 美化插件
 Description: 航·中文大字素材
 Author: Ntonia
