@@ -192,21 +192,6 @@ Sileodepiction: https://ntonia-ios.github.io/depictions/com.ntonia.repo.info.jso
 
 Package: com.ntonia.stayshot-edit
 Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64.deb
-Size: 43900
-MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
-SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
-SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
-Section: 美化插件
-Description: 网友趁热拿铁的素材
-Author: Ntonia
-Name: StayShot Edit-网友素材
-
-Package: com.ntonia.stayshot-edit
-Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: Ntonia
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -215,6 +200,21 @@ Size: 43896
 MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
 SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
 SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
+Section: 美化插件
+Description: 网友趁热拿铁的素材
+Author: Ntonia
+Name: StayShot Edit-网友素材
+
+Package: com.ntonia.stayshot-edit
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64.deb
+Size: 43900
+MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
+SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
+SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
 Section: 美化插件
 Description: 网友趁热拿铁的素材
 Author: Ntonia
@@ -253,21 +253,21 @@ Author: Ntonia
 Name: StayShot-中文大字素材
 
 Package: com.opa334.crane
-Section: 工具
-Installed-Size: 3268
-Maintainer: opa334
-Architecture: iphoneos-arm64
 Version: 1.3.18
+Architecture: iphoneos-arm64
+Maintainer: opa334
+Installed-Size: 3268
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.5), com.opa334.libsandy (>= 1.1.6), com.opa334.libundirect (>= 1.1.4) | firmware (<< 14.0)
 Conflicts: com.opa334.cranelite, com.opa334.crane13lite, com.opa334.crane13, com.rpgfarm.slices3, com.subdiox.slices2, com.expetelek.slices
-Description: Multiple containers for your applications!
-Name: Crane
-Author: opa334
 Filename: debs/Crane_1.3.18_iphoneos-arm64.deb
 Size: 606912
 MD5sum: d106cb438c8033e3dca6df8ff81ce9d5
 SHA1: 7dfbb098e08c34156ecd3374c44b912f80144c5d
 SHA256: bdc4362e4c1bbc6a9f013ee6277625f8b76716d5a7a9217692ec971d2e33f09a
+Section: 工具
+Description: Multiple containers for your applications!
+Author: opa334
+Name: Crane
 
 Package: com.opa334.crane
 Version: 1.3.18-2
@@ -287,22 +287,22 @@ Author: opa334
 Name: Crane
 
 Package: com.roothide.patcher
-Name: Patcher-中文版
-Depends: firmware (>= 15.0), libxar1, ldid, file, dpkg, gawk, plutil(>= 0.2.2-1), uikittools(>= 2.1.6-4)
-Description:插件转换器，将插件转换成隐根版本，这款转换器将英文改成中文
-Author: roothide
-Section: 工具
-Icon: https://github.com/roothide/RootHidePatcher/blob/master/derootifier-2-modified.png?raw=true
-Depiction: https://github.com/roothide/RootHidePatcher
-Support: https://github.com/roothide/RootHidePatcher
-Architecture: iphoneos-arm64e
 Version: 2.1.5
+Architecture: iphoneos-arm64e
 Installed-Size: 2476
+Depends: firmware (>= 15.0), libxar1, ldid, file, dpkg, gawk, plutil(>= 0.2.2-1), uikittools(>= 2.1.6-4)
 Filename: debs/插件转换器-中文版.deb
 Size: 894740
 MD5sum: 328186290f25afba4e985ae488e0f435
 SHA1: eb0cf29b38add5d4f34dd8d6a161a46d738de754
 SHA256: 8212edb9580f76e4bd4d7b704f3f29ecfbca39605d1d92b465417ec8efaf3356
+Section: 工具
+Description: 插件转换器，将插件转换成隐根版本，这款转换器将英文改成中文
+Author: roothide
+Depiction: https://github.com/roothide/RootHidePatcher
+Icon: https://github.com/roothide/RootHidePatcher/blob/master/derootifier-2-modified.png?raw=true
+Name: Patcher-中文版
+Support: https://github.com/roothide/RootHidePatcher
 
 Package: com.saoqiang.switchart
 Version: 0.1.3-13
