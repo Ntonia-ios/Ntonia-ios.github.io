@@ -16,21 +16,21 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn
 Name: VPN切换
 
 Package: com.brkr1.tweaks.betterccvpn
-Version: 3.6
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 696
+Name: VPN切换
 Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Maintainer: Ntonia
+Author: Ntonia
+Section: CC模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64e
+Version: 3.6
+Installed-Size: 696
 Filename: debs/VPN切换_3.6_RootHide.deb
 Size: 291366
 MD5sum: 9e23bec7da3013dd937cbf6dc00a0658
 SHA1: 2914c92f85b66650e12b1a032da128b2033002cf
 SHA256: 7c10f9c615e8a2bfafebe065b4406f7086003803887b166b7e64d6f9aeb0c9f9
-Section: CC模块
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
-Name: VPN切换
 
 Package: com.minis.cclighttime
 Version: 0.1.31
@@ -224,22 +224,6 @@ Name: StayShot Edit-网友素材
 
 Package: com.ntonia.stayshot-sucai
 Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Depends: mobilesubstrate, firmware (>= 15.0)
-Replaces: com.susudear.stayshot.markup,com.susudear.susuocr,com.susudear.stayshot.long-screenshot,com.susudear.stayshot,com.ntonia.stayshot-edit
-Filename: debs/StayShot-中文大字素材-arm64e.deb
-Size: 63220
-MD5sum: b0cf244dba4adac06e357c8a53269304
-SHA1: 7356221810ca17c7ce690b9c24b032c9bae7a210
-SHA256: 2ea25115620cfe8ece5ea086ec7ebb0eba3f14d8fc4e62b67e06d30613bbbe6b
-Section: 美化插件
-Description: 航·中文大字素材
-Author: Ntonia
-Name: StayShot-中文大字素材
-
-Package: com.ntonia.stayshot-sucai
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Ntonia
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -249,6 +233,22 @@ Size: 63292
 MD5sum: 0bce02b3dd33b3fcf0061b28dd8d926e
 SHA1: 60fdd8f0eee67d2b30d878e5df243edb9fd54c60
 SHA256: a10dd71467b4e3456aba9c3e8b88b5182f4e058b88051b10884cd89e80b56e7c
+Section: 美化插件
+Description: 航·中文大字素材
+Author: Ntonia
+Name: StayShot-中文大字素材
+
+Package: com.ntonia.stayshot-sucai
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Replaces: com.susudear.stayshot.markup,com.susudear.susuocr,com.susudear.stayshot.long-screenshot,com.susudear.stayshot,com.ntonia.stayshot-edit
+Filename: debs/StayShot-中文大字素材-arm64e.deb
+Size: 63220
+MD5sum: b0cf244dba4adac06e357c8a53269304
+SHA1: 7356221810ca17c7ce690b9c24b032c9bae7a210
+SHA256: 2ea25115620cfe8ece5ea086ec7ebb0eba3f14d8fc4e62b67e06d30613bbbe6b
 Section: 美化插件
 Description: 航·中文大字素材
 Author: Ntonia
