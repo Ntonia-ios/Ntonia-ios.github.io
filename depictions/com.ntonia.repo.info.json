@@ -8,8 +8,7 @@
             "views": [
                 {
                     "class": "DepictionHeaderView",
-                    "title": "言中有刃，出口需慎
-外言无刃，取则自困"
+                    "title": "言中有刃，出口需慎；外言无刃，取则自困"
                 },
                 {
                     "class": "DepictionMarkdownView",
