@@ -1,22 +1,5 @@
 Package: com.brkr1.tweaks.betterccvpn
 Version: 3.6
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Installed-Size: 696
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/VPN切换_3.6_rootless.deb
-Size: 214156
-MD5sum: 78f87fd9da7df8ec90aa27860c1f26f4
-SHA1: 39039eb0797afe361a43dd6092f4d6a76d40a0b0
-SHA256: 559354e03ba857f3b405ccda75e365b75862c747fbeb75652a6ecf9acf645fe8
-Section: CC模块
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
-Name: VPN切换
-
-Package: com.brkr1.tweaks.betterccvpn
-Version: 3.6
 Architecture: iphoneos-arm64e
 Maintainer: Ntonia
 Installed-Size: 696
@@ -26,6 +9,23 @@ Size: 291366
 MD5sum: 9e23bec7da3013dd937cbf6dc00a0658
 SHA1: 2914c92f85b66650e12b1a032da128b2033002cf
 SHA256: 7c10f9c615e8a2bfafebe065b4406f7086003803887b166b7e64d6f9aeb0c9f9
+Section: CC模块
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Name: VPN切换
+
+Package: com.brkr1.tweaks.betterccvpn
+Version: 3.6
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 696
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/VPN切换_3.6_rootless.deb
+Size: 214156
+MD5sum: 78f87fd9da7df8ec90aa27860c1f26f4
+SHA1: 39039eb0797afe361a43dd6092f4d6a76d40a0b0
+SHA256: 559354e03ba857f3b405ccda75e365b75862c747fbeb75652a6ecf9acf645fe8
 Section: CC模块
 Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
 Author: Ntonia
@@ -304,52 +304,52 @@ Author: 骚强
 Name: 骚强动态开关
 
 Package: com.simon.ccglow
-Name: 控制中心发光
-Description:控制中心发光
-Maintainer: Simon
-Author: Simon
-Section: 工具
-Depends: mobilesubstrate
-Architecture: iphoneos-arm64
 Version: 2.0.3
+Architecture: iphoneos-arm64
+Maintainer: Simon
 Installed-Size: 536
+Depends: mobilesubstrate
 Filename: debs/控制中心发光_2.0.3.deb
 Size: 78734
 MD5sum: db5c233fc64aeebf25f1888e14c883e7
 SHA1: 7d0829645b7bddbdb4a246a9f99950b7a12159e4
 SHA256: ab74cb1124a9fe079a958729f48c860a2501fe5f3a2ec2f589b9c8d2517f9bab
+Section: 工具
+Description: 控制中心发光
+Author: Simon
+Name: 控制中心发光
 
 Package: com.simon.ccweathermodule
-Name: CCWeather Module
-Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（市级）
-Maintainer: simon
-Author: simon
-Section: CC模块
-Depends: mobilesubstrate, firmware (>= 14.0)
-Architecture: iphoneos-arm64
 Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: simon
 Installed-Size: 380
+Depends: mobilesubstrate, firmware (>= 14.0)
 Filename: debs/控制中心天气_市级.deb
 Size: 87042
 MD5sum: 9ddb8a1bf3c4281466cfca1fe4ea810e
 SHA1: fee9d64bb31d57fa2858e62fe8cdf99cc5fa9357
 SHA256: 81891f087ec7540c02119f31810e88d45da9787922867da67dc766b28fbc0edd
+Section: CC模块
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（市级）
+Author: simon
+Name: CCWeather Module
 
 Package: com.simon.ccweathermodule
-Name: CCWeather Module
-Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（区级）
-Maintainer: simon
-Author: simon
-Section: CC模块
-Depends: mobilesubstrate, firmware (>= 14.0)
-Architecture: iphoneos-arm64
 Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: simon
 Installed-Size: 380
+Depends: mobilesubstrate, firmware (>= 14.0)
 Filename: debs/控制中心天气_区级.deb
 Size: 88060
 MD5sum: 716ec607d29a277367752f5acc2cfc12
 SHA1: e8ebae6f185d8e8c583e4cf2d59f8ef8e6352632
 SHA256: 45a4d0953504c55e4ca42069c42f5b3589b4a0176ef379b6fcb20379fc4e761b
+Section: CC模块
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（区级）
+Author: simon
+Name: CCWeather Module
 
 Package: com.spark.snowboard
 Version: 1.5.50
