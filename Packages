@@ -141,38 +141,38 @@ Author: Ntonia
 Name: 锁屏信息隐藏
 
 Package: com.netskao.perfectgrabber
-Name: 游戏便捷卡片
-Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Architecture: iphoneos-arm64
 Version: 3.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
 Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: debs/游戏便捷卡片_3.0_rootless.deb
 Size: 228310
 MD5sum: bdc27a00c379e8de9b89ed6227711086
 SHA1: 487f60fc578eb036b7b502dd2d7817c2255e1de2
 SHA256: 138c3f38178ed42c6212ad95c411149c15f459c2629416a819c7685db44f6d32
+Section: 工具
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Name: 游戏便捷卡片
 
 Package: com.netskao.perfectgrabber
-Name: 游戏便捷卡片
-Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Architecture: iphoneos-arm64e
 Version: 3.0+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
 Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: debs/游戏便捷卡片_3.0_roothide.deb
 Size: 365008
 MD5sum: 2b1b42b8a8840388b2f20f8b882fb1ed
 SHA1: b49c69cc03e29dc3717aa3be3fdb970c1fed3947
 SHA256: f00dd7d5bfad351ae1fdbda945add46c843309d310615af565749af4e5571f42
+Section: 工具
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Name: 游戏便捷卡片
 
 Package: com.ntonia.repo.info
 Version: 1.0.0
@@ -192,21 +192,6 @@ Sileodepiction: https://ntonia-ios.github.io/depictions/com.ntonia.repo.info.jso
 
 Package: com.ntonia.stayshot-edit
 Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64.deb
-Size: 43900
-MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
-SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
-SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
-Section: 美化插件
-Description: 网友趁热拿铁的素材
-Author: Ntonia
-Name: StayShot Edit-网友素材
-
-Package: com.ntonia.stayshot-edit
-Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: Ntonia
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -215,6 +200,21 @@ Size: 43896
 MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
 SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
 SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
+Section: 美化插件
+Description: 网友趁热拿铁的素材
+Author: Ntonia
+Name: StayShot Edit-网友素材
+
+Package: com.ntonia.stayshot-edit
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64.deb
+Size: 43900
+MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
+SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
+SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
 Section: 美化插件
 Description: 网友趁热拿铁的素材
 Author: Ntonia
