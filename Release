@@ -6,3 +6,20 @@ Codename: stable
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Ntonia Jailbreak Repository
+Date: Thu, 10 Dec 2026 20:05:36 +0800
+
+MD5Sum:
+ e1f7fc4fc80c632043926280243b5cfb 15173 Packages
+ eda665f8d27d78ca7aef444274a2530a 5181 Packages.gz
+SHA1:
+ c35c7a4a77b153cc9fe4f264e22bda5b68aba19a 15173 Packages
+ e34f9689c611e076e6f357ed5070c996cf82f409 5181 Packages.gz
+SHA256:
+ 4ccaaaf4dd7f5167a4cb41d3a53bfe022136e0be09edf356bfa0deb5a28d1998 15173 Packages
+ a5f7ebcbf68a6092fd0aaf5a22ebdafbdd23ba1fef58498a712fe71787020850 5181 Packages.gz
+MD5Sum:
+ e57232dcea89949001f2fdee8d86b1d5 5231 Packages.bz2
+SHA1:
+ 2ebd6d960abcfdd2a5c6ad1b7a26220712c7439c 5231 Packages.bz2
+SHA256:
+ 5697c0ec25e419ee71c413a4c64a79a915d5e397a64ff0201fa1ff35d07177ef 5231 Packages.bz2
