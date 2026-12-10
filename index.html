@@ -2,79 +2,40 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ntonia‑iOS Repo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#12131a">
+<title>Ntonia越狱源</title>
+<link rel="icon" href="avatar.jpeg" type="image/jpeg">
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-body{background:#12131a;color:#e6e8f0;min-height:100vh;padding:40px 20px}
-.container{max-width:720px;margin:0 auto}
-h1{font-size:30px;margin-bottom:8px}
-.sub{color:#989cb0;margin-bottom:32px}
-.card{background:#1b1d29;border-radius:14px;padding:24px;margin-bottom:22px;border:1px solid #2c2f40}
-.repo-url{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-input{flex:1;min-width:220px;padding:12px 14px;border-radius:8px;border:none;background:#0f1017;color:#fff;font-size:15px;outline:1px solid #33364a}
-button{padding:12px 18px;border-radius:8px;border:none;background:#4b6cff;color:#fff;font-weight:600;cursor:pointer;transition:.2s}
-button:hover{background:#3958e8}
-.tip{margin-top:10px;font-size:13px;color:#7f849c;height:18px}
-h2{font-size:18px;margin-bottom:14px;color:#d4d8ee}
-ol{padding-left:20px;line-height:1.9;color:#c5c9df}
-.note{background:#232533;padding:14px;border-radius:10px;margin-top:12px;color:#b0b5cf;font-size:14px;line-height:1.7}
-.footer{margin-top:40px;text-align:center;color:#6b708a;font-size:13px}
+/* 紧凑布局：较小文字、较宽卡片，减少纵向留白 */
+*{box-sizing:border-box}body{margin:0;background:#12131a;color:#e6e8f0;font:13px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh;padding:24px 12px;background-image:radial-gradient(ellipse at 50% 0%,#29334c 0,transparent 55%)}.container{max-width:880px;margin:auto}.hero{text-align:center;padding:4px 0 18px}.avatar{width:86px;height:86px;object-fit:cover;border-radius:50%;border:2px solid #b6cdff;box-shadow:0 0 0 4px #789cff22,0 0 16px #8db1ff99,0 0 34px #6d8fff55;display:block;margin:0 auto 14px}h1{font-size:23px;letter-spacing:.3px;line-height:1.4;margin:0 0 5px}.sub{color:#a4abc1;font-size:12px;margin:0}.badges{display:flex;justify-content:center;gap:7px;flex-wrap:wrap;margin-top:9px}.badge{font-size:11px;color:#becfff;background:#526baa22;border:1px solid #7a99e033;border-radius:20px;padding:2px 9px}.card{background:#1b1d29ef;border-radius:14px;padding:16px;margin-bottom:12px;border:1px solid #34394c;box-shadow:0 8px 20px #00000012}h2{font-size:15px;line-height:1.4;margin:0 0 10px;color:#e1e7fc}.repo-url{display:flex;gap:7px;align-items:stretch}input{flex:1;min-width:0;width:100%;padding:10px 8px;border-radius:8px;border:1px solid #373f56;background:#10121c;color:#dde6ff;font-size:12px}button{flex-shrink:0;padding:10px;border-radius:8px;border:0;background:#657ff3;color:white;font-size:12px;font-weight:600;cursor:pointer}button:active{background:#4b63d0}button:focus-visible,input:focus-visible{outline:2px solid #aec0ff;outline-offset:3px}.tip{margin-top:7px;font-size:11px;color:#a6b8ec;line-height:1.5}.tip:empty{display:none}ol{margin:0;padding-left:20px;line-height:1.8;color:#c5c9df}.note{background:#252a3b;padding:10px 12px;border-radius:9px;margin-top:10px;color:#b8c0d7;font-size:12px;line-height:1.7}.footer{margin:18px 0 8px;text-align:center;color:#7d87a3;font-size:11px}@media(min-width:700px){.container{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hero,.footer,.card:first-of-type{grid-column:1/-1}.card{margin:0}.hero{padding-bottom:8px}.footer{margin-top:4px}}@media(max-width:350px){.repo-url{flex-wrap:wrap}.repo-url button{width:100%}}
 </style>
 </head>
 <body>
-<div class="container">
-    <h1>Ntonia‑iOS 软件源</h1>
-    <div class="sub">TrollStore · Dopamine Rootless Tweaks</div>
-
-    <div class="card">
-        <h2>源地址</h2>
-        <div class="repo-url">
-            <input id="urlBox" readonly value="https://ntonia-ios.github.io/repo">
-            <button id="copyBtn">一键复制</button>
-        </div>
-        <div class="tip" id="msg"></div>
-    </div>
-
-    <div class="card">
-        <h2>添加源教程</h2>
-        <ol>
-            <li>打开 Sileo / Zebra / Saily</li>
-            <li>点「源」→右上角「+」</li>
-            <li>粘贴上面的源地址</li>
-            <li>等待刷新完成即可浏览插件</li>
-        </ol>
-        <div class="note">
-            ⚠️ 本源插件主要适配 <b>Rootless（无根/隐根）</b>，iOS 15‑16。
-            Rootful 设备安装前请查看插件详情标注。
-        </div>
-    </div>
-
-    <div class="card">
-        <h2>说明</h2>
-        <div class="note">
-            如有插件闪退、安全模式问题，请前往项目反馈。
-        </div>
-    </div>
-
-    <div class="footer">© Ntonia‑iOS Repo</div>
-</div>
-
+<main class="container">
+<header class="hero">
+<img class="avatar" src="avatar.jpeg" alt="Ntonia 头像" width="112" height="112">
+<h1>Ntonia越狱源</h1>
+<p class="sub">你的 iOS 插件与工具收藏站</p>
+<div class="badges"><span class="badge">Rootless</span><span class="badge">RootHide</span></div>
+</header>
+<section class="card">
+<h2>源地址</h2>
+<div class="repo-url"><input id="urlBox" aria-label="软件源地址" readonly spellcheck="false"><button id="copyBtn" type="button">一键复制</button></div>
+<div class="tip" id="msg" role="status" aria-live="polite"></div>
+</section>
+<section class="card">
+<h2>添加源教程</h2>
+<ol><li>打开 Sileo / Zebra / Saily</li><li>进入「软件源」，点击添加按钮</li><li>粘贴上面的源地址</li><li>等待刷新完成，即可浏览插件</li></ol>
+<div class="note">安装前请查看插件详情，确认支持的 iOS 版本和越狱环境。<b>无根（Rootless）与隐根（RootHide）安装包不一定通用</b>，请按设备环境选择。</div>
+</section>
+<section class="card"><h2>使用说明</h2><div class="note">如遇插件闪退、安装失败或安全模式，请记录设备型号、系统版本及插件版本，再前往项目反馈。安装前建议备份重要数据。</div></section>
+<footer class="footer">© Ntonia越狱源</footer>
+</main>
 <script>
-const box=document.getElementById("urlBox");
-const btn=document.getElementById("copyBtn");
-const msg=document.getElementById("msg");
-btn.onclick=async ()=>{
-    try{
-        await navigator.clipboard.writeText(box.value);
-        msg.innerText="✅ 源地址复制成功，可以直接粘贴到包管理器";
-    }catch(e){
-        box.select();
-        document.execCommand('copy');
-        msg.innerText="✅ 已选中，请手动复制";
-    }
-    setTimeout(()=>msg.innerText="",3000);
-};
+const box=document.getElementById('urlBox'),btn=document.getElementById('copyBtn'),msg=document.getElementById('msg');
+box.value='https://ntonia-ios.github.io/repo/';
+let timer;btn.onclick=async()=>{clearTimeout(timer);let copied=false;try{await navigator.clipboard.writeText(box.value);copied=true}catch(e){box.focus();box.select();box.setSelectionRange(0,box.value.length);try{copied=document.execCommand('copy')}catch(e){}}msg.textContent=copied?'✓ 源地址已复制，请粘贴到包管理器':'已选中源地址，请长按并选择复制';timer=setTimeout(()=>{msg.textContent=''},5000)};
 </script>
 </body>
 </html>
