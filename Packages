@@ -34,23 +34,6 @@ Name: VPN切换
 
 Package: com.minis.cclighttime
 Version: 0.1.31
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 472
-Depends: com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/自动锁定_0.1.31_roothide.deb
-Size: 84344
-MD5sum: fd61fbb4e4f17cc6c8511bd9bca197b2
-SHA1: dcc3a082dbd4671fd70730cca7b76493c7ccb2ea
-SHA256: 43fa98a69af4ceb4231458fd6a3577d27ce12e674fc7987506f48bc3585eae22
-Section: CC模块
-Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
-Name: 自动锁定cc模块
-
-Package: com.minis.cclighttime
-Version: 0.1.31
 Architecture: iphoneos-arm64
 Maintainer: Ntonia
 Installed-Size: 472
@@ -60,6 +43,23 @@ Size: 61108
 MD5sum: a6cbaa9d8ea0e4db6dd3e987bc84cee6
 SHA1: 86d28ee8b5bf45da967d214c4f0df39c2e3d5e8e
 SHA256: 47c4589c2455f071781a45d9a9ee2a6426c30191d99752a98c31d5e44114efbe
+Section: CC模块
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Name: 自动锁定cc模块
+
+Package: com.minis.cclighttime
+Version: 0.1.31
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 472
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/自动锁定_0.1.31_roothide.deb
+Size: 84344
+MD5sum: fd61fbb4e4f17cc6c8511bd9bca197b2
+SHA1: dcc3a082dbd4671fd70730cca7b76493c7ccb2ea
+SHA256: 43fa98a69af4ceb4231458fd6a3577d27ce12e674fc7987506f48bc3585eae22
 Section: CC模块
 Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
 Author: Ntonia
@@ -175,35 +175,20 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main
 Name: 游戏便捷卡片
 
 Package: com.ntonia.repo.info
+Name: A-空包说明
 Version: 1.0.0
 Architecture: all
 Maintainer: Ntonia
-Filename: debs/空包说明.deb
-Size: 776
-MD5sum: f8cb50d309bedf63d3a5f58f23dd017d
-SHA1: d901b99f5002c3dba5dc21590a04e307039da7e9
-SHA256: 6f6ec568db020bfb6b27f38b686db67109d5924ed7c47ef0e96a294c6a6bfdee
 Section: Utilities
-Description: 这里是Ntonia自用软件源
+Description: qq：291148207
 Author: Ntonia
-Icon: https://ntonia-ios.github.io/images/空包说明.png
-Name: A-空包说明
-Sileodepiction: https://ntonia-ios.github.io/depictions/com.ntonia.repo.info.json
-
-Package: com.ntonia.stayshot-edit
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64e.deb
-Size: 43896
-MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
-SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
-SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
-Section: 美化插件
-Description: 网友趁热拿铁的素材
-Author: Ntonia
-Name: StayShot Edit-网友素材
+SileoDepiction: https://ntonia-ios.github.io/repo/depictions/com.ntonia.repo.info.json
+Icon: https://ntonia-ios.github.io/repo/icon/空包说明.png
+Filename: debs/空包说明.deb
+Size: 710
+MD5sum: e0c276d6ab9e22e0564a176bb79dbcea
+SHA1: 610af047026576160fb10977c234bfd961186bf7
+SHA256: adbb7c1ecf6638f3fb5f8325268e049c520fc181bd4aec285fc159dfb2c43588
 
 Package: com.ntonia.stayshot-edit
 Version: 1.0.0
@@ -215,6 +200,21 @@ Size: 43900
 MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
 SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
 SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
+Section: 美化插件
+Description: 网友趁热拿铁的素材
+Author: Ntonia
+Name: StayShot Edit-网友素材
+
+Package: com.ntonia.stayshot-edit
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64e.deb
+Size: 43896
+MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
+SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
+SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
 Section: 美化插件
 Description: 网友趁热拿铁的素材
 Author: Ntonia
