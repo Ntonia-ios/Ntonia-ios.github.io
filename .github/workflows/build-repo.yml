@@ -6,10 +6,15 @@ on:
       - main
     paths:
       - 'debs/**'
+      - '.github/workflows/build-repo.yml'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: build-ntonia-repo
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -22,43 +27,130 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y dpkg-dev gzip xz-utils bzip2
+          sudo apt-get install -y dpkg-dev gzip xz-utils bzip2 python3
 
-      - name: Build Packages
+      - name: Build and verify Packages
+        shell: bash
         run: |
-          set -e
+          set -euo pipefail
 
-          echo "Scanning all .deb files..."
-
+          # 所有压缩索引均从同一份 Packages 生成。
           dpkg-scanpackages -m debs /dev/null > Packages
 
-          gzip -9 -c Packages > Packages.gz
+          # -n 不写入原文件名与时间戳。
+          gzip -n -9 -c Packages > Packages.gz
           xz -9 -c Packages > Packages.xz
           bzip2 -9 -c Packages > Packages.bz2
 
-          echo "Packages generated:"
-          cat Packages
+          # 验证压缩文件完整性及解压后的内容。
+          gzip -t Packages.gz
+          xz -t Packages.xz
+          bzip2 -t Packages.bz2
 
-      - name: Create Release
+          gzip -dc Packages.gz | cmp - Packages
+          xz -dc Packages.xz | cmp - Packages
+          bzip2 -dc Packages.bz2 | cmp - Packages
+
+      - name: Create and verify Release
+        shell: bash
         run: |
-          cat > Release <<EOF
-          Origin: Ntonia
-          Label: Ntonia
-          Suite: stable
-          Version: 1.0
-          Codename: stable
-          Architectures: iphoneos-arm64 iphoneos-arm64e
-          Components: main
-          Description: Ntonia Jailbreak Repository
-          EOF
+          set -euo pipefail
+
+          python3 <<'PY'
+          import hashlib
+          from datetime import datetime, timezone
+          from email.utils import format_datetime
+          from pathlib import Path
+
+          files = [
+              "Packages",
+              "Packages.gz",
+              "Packages.xz",
+              "Packages.bz2",
+          ]
+
+          algorithms = [
+              ("MD5Sum", "md5"),
+              ("SHA1", "sha1"),
+              ("SHA256", "sha256"),
+              ("SHA512", "sha512"),
+          ]
+
+          lines = [
+              "Origin: Ntonia",
+              "Label: Ntonia",
+              "Suite: stable",
+              "Version: 1.0",
+              "Codename: stable",
+              "Architectures: iphoneos-arm64 iphoneos-arm64e",
+              "Components: main",
+              "Description: Ntonia Jailbreak Repository",
+              "Date: " + format_datetime(
+                  datetime.now(timezone.utc), usegmt=True
+              ),
+          ]
+
+          for field, algorithm in algorithms:
+              lines.append(field + ":")
+              for filename in files:
+                  data = Path(filename).read_bytes()
+                  digest = hashlib.new(algorithm, data).hexdigest()
+                  lines.append(
+                      f" {digest} {len(data)} {filename}"
+                  )
+
+          release = Path("Release")
+          release.write_text(
+              "\n".join(lines) + "\n",
+              encoding="utf-8",
+          )
+
+          # 重新读取并验证 Release 记录的大小和校验值。
+          sections = dict(algorithms)
+          current = None
+          checked = 0
+
+          for line in release.read_text().splitlines():
+              if not line.startswith(" "):
+                  current = sections.get(
+                      line.removesuffix(":")
+                  )
+                  continue
+
+              if current:
+                  digest, size, filename = line.split()
+                  data = Path(filename).read_bytes()
+                  assert len(data) == int(size), filename
+                  assert hashlib.new(
+                      current, data
+                  ).hexdigest() == digest, filename
+                  checked += 1
+
+          assert checked == len(files) * len(algorithms)
+          print(release.read_text())
+          print("Release checksums verified.")
+          PY
 
       - name: Commit repository files
+        shell: bash
         run: |
+          set -euo pipefail
+
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+users.noreply.github.com"
+          git config user.email \
+            "41898282+users.noreply.github.com"
 
-          git add Packages Packages.gz Packages.xz Packages.bz2 Release
+          git add \
+            Packages \
+            Packages.gz \
+            Packages.xz \
+            Packages.bz2 \
+            Release
 
-          git commit -m "Update Ntonia Repo" || echo "No changes"
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
 
-          git push
+          git commit -m "Update Ntonia Repo indexes"
+          git push origin HEAD:main
