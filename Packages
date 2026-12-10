@@ -192,21 +192,6 @@ Sileodepiction: https://ntonia-ios.github.io/depictions/com.ntonia.repo.info.jso
 
 Package: com.ntonia.stayshot-edit
 Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64e.deb
-Size: 43896
-MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
-SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
-SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
-Section: 美化插件
-Description: 网友趁热拿铁的素材
-Author: Ntonia
-Name: StayShot Edit-网友素材
-
-Package: com.ntonia.stayshot-edit
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Ntonia
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -215,6 +200,21 @@ Size: 43900
 MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
 SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
 SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
+Section: 美化插件
+Description: 网友趁热拿铁的素材
+Author: Ntonia
+Name: StayShot Edit-网友素材
+
+Package: com.ntonia.stayshot-edit
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64e.deb
+Size: 43896
+MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
+SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
+SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
 Section: 美化插件
 Description: 网友趁热拿铁的素材
 Author: Ntonia
@@ -304,52 +304,52 @@ Author: 骚强
 Name: 骚强动态开关
 
 Package: com.simon.ccglow
-Version: 2.0.3
-Architecture: iphoneos-arm64
-Maintainer: Simon
-Installed-Size: 536
-Depends: mobilesubstrate
-Filename: debs/控制中心发光_2.0.3.deb
-Size: 78732
-MD5sum: 718ca3eed4df8aa7abdf01d7696464a7
-SHA1: 0fac3b22ceb84c07d43c022022d5350679665d57
-SHA256: 84fde04ad1038ee2306cb67f2fa352d2a098f484c6aadca677fb039cc13c6c27
-Section: Tweaks
-Description: 控制中心发光
-Author: Simon
 Name: 控制中心发光
+Description:控制中心发光
+Maintainer: Simon
+Author: Simon
+Section: 工具
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 2.0.3
+Installed-Size: 536
+Filename: debs/控制中心发光_2.0.3.deb
+Size: 78734
+MD5sum: db5c233fc64aeebf25f1888e14c883e7
+SHA1: 7d0829645b7bddbdb4a246a9f99950b7a12159e4
+SHA256: ab74cb1124a9fe079a958729f48c860a2501fe5f3a2ec2f589b9c8d2517f9bab
 
 Package: com.simon.ccweathermodule
+Name: CCWeather Module
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（市级）
+Maintainer: simon
+Author: simon
+Section: CC模块
+Depends: mobilesubstrate, firmware (>= 14.0)
+Architecture: iphoneos-arm64
 Version: 1.0.1
-Architecture: iphoneos-arm64
-Maintainer: simon
 Installed-Size: 380
-Depends: mobilesubstrate, firmware (>= 14.0)
 Filename: debs/控制中心天气_市级.deb
-Size: 87026
-MD5sum: 81e4ab606a08ecf3a00703b7157bd116
-SHA1: 06f9ca93cc56d15faab555bbee89d1dd7e72905c
-SHA256: d0a78dd8275ba5621f8d22cfaea61e1bb69f361667924cf9ced3bcbd1c32051b
-Section: Tweaks
-Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报。
-Author: simon
-Name: CCWeather Module
+Size: 87042
+MD5sum: 9ddb8a1bf3c4281466cfca1fe4ea810e
+SHA1: fee9d64bb31d57fa2858e62fe8cdf99cc5fa9357
+SHA256: 81891f087ec7540c02119f31810e88d45da9787922867da67dc766b28fbc0edd
 
 Package: com.simon.ccweathermodule
-Version: 1.0.2
-Architecture: iphoneos-arm64
-Maintainer: simon
-Installed-Size: 380
-Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: debs/控制中心天气_区级.deb
-Size: 88046
-MD5sum: ccb8784555ec858e62ded0c7ede8e4c3
-SHA1: 138c0c8439a10d605079b96a95ac800ae79ddb2c
-SHA256: bbddeede3fb95eb69db9d851761521b3e862cb15d71c749ee2d5726f792c37aa
-Section: Tweaks
-Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报。
-Author: simon
 Name: CCWeather Module
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（区级）
+Maintainer: simon
+Author: simon
+Section: CC模块
+Depends: mobilesubstrate, firmware (>= 14.0)
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Installed-Size: 380
+Filename: debs/控制中心天气_区级.deb
+Size: 88060
+MD5sum: 716ec607d29a277367752f5acc2cfc12
+SHA1: e8ebae6f185d8e8c583e4cf2d59f8ef8e6352632
+SHA256: 45a4d0953504c55e4ca42069c42f5b3589b4a0176ef379b6fcb20379fc4e761b
 
 Package: com.spark.snowboard
 Version: 1.5.50
