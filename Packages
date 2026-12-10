@@ -1,22 +1,5 @@
 Package: com.brkr1.tweaks.betterccvpn
 Version: 3.6
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 696
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/VPN切换_3.6_RootHide.deb
-Size: 291366
-MD5sum: 9e23bec7da3013dd937cbf6dc00a0658
-SHA1: 2914c92f85b66650e12b1a032da128b2033002cf
-SHA256: 7c10f9c615e8a2bfafebe065b4406f7086003803887b166b7e64d6f9aeb0c9f9
-Section: CC模块
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
-Name: VPN切换
-
-Package: com.brkr1.tweaks.betterccvpn
-Version: 3.6
 Architecture: iphoneos-arm64
 Maintainer: Ntonia
 Installed-Size: 696
@@ -26,6 +9,23 @@ Size: 214156
 MD5sum: 78f87fd9da7df8ec90aa27860c1f26f4
 SHA1: 39039eb0797afe361a43dd6092f4d6a76d40a0b0
 SHA256: 559354e03ba857f3b405ccda75e365b75862c747fbeb75652a6ecf9acf645fe8
+Section: CC模块
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Name: VPN切换
+
+Package: com.brkr1.tweaks.betterccvpn
+Version: 3.6
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 696
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/VPN切换_3.6_RootHide.deb
+Size: 291366
+MD5sum: 9e23bec7da3013dd937cbf6dc00a0658
+SHA1: 2914c92f85b66650e12b1a032da128b2033002cf
+SHA256: 7c10f9c615e8a2bfafebe065b4406f7086003803887b166b7e64d6f9aeb0c9f9
 Section: CC模块
 Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
 Author: Ntonia
@@ -175,20 +175,20 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main
 Name: 游戏便捷卡片
 
 Package: com.ntonia.repo.info
+Name: A-空包说明
 Version: 1.0.0
 Architecture: all
 Maintainer: Ntonia
+Section: Utilities
+Description: qq：291148207
+Author: Ntonia
+SileoDepiction: https://ntonia-ios.github.io/repo/depictions/com.ntonia.repo.info.json
+Icon: https://ntonia-ios.github.io/repo/icon/A-kbsm.png
 Filename: debs/空包说明.deb
 Size: 712
 MD5sum: c84c7a357aa2f52a70c2828f3b1f18f4
 SHA1: 9f01397a8439d5af774d1ae36fa839166b865917
 SHA256: 7c7ee26b4d4f640994ee71c16f90d7c469a5de7838bca728ee9ed39f0e74ae9a
-Section: Utilities
-Description: qq：291148207
-Author: Ntonia
-Icon: https://ntonia-ios.github.io/repo/icon/A-kbsm.png
-Name: A-空包说明
-Sileodepiction: https://ntonia-ios.github.io/repo/depictions/com.ntonia.repo.info.json
 
 Package: com.ntonia.stayshot-edit
 Version: 1.0.0
