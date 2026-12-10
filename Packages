@@ -16,21 +16,21 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn
 Name: VPN切换
 
 Package: com.brkr1.tweaks.betterccvpn
-Name: VPN切换
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Maintainer: Ntonia
-Author: Ntonia
-Section: CC模块
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
-Architecture: iphoneos-arm64e
 Version: 3.6
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
 Installed-Size: 696
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
 Filename: debs/VPN切换_3.6_RootHide.deb
 Size: 291366
 MD5sum: 9e23bec7da3013dd937cbf6dc00a0658
 SHA1: 2914c92f85b66650e12b1a032da128b2033002cf
 SHA256: 7c10f9c615e8a2bfafebe065b4406f7086003803887b166b7e64d6f9aeb0c9f9
+Section: CC模块
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Name: VPN切换
 
 Package: com.minis.cclighttime
 Version: 0.1.31
@@ -194,21 +194,6 @@ Sileodepiction: https://ntonia-ios.github.io/depictions/com.ntonia.repo.info.jso
 
 Package: com.ntonia.stayshot-edit
 Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64.deb
-Size: 43900
-MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
-SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
-SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
-Section: 美化插件
-Description: 网友趁热拿铁的素材
-Author: Ntonia
-Name: StayShot Edit-网友素材
-
-Package: com.ntonia.stayshot-edit
-Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: Ntonia
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -217,6 +202,21 @@ Size: 43896
 MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
 SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
 SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
+Section: 美化插件
+Description: 网友趁热拿铁的素材
+Author: Ntonia
+Name: StayShot Edit-网友素材
+
+Package: com.ntonia.stayshot-edit
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64.deb
+Size: 43900
+MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
+SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
+SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
 Section: 美化插件
 Description: 网友趁热拿铁的素材
 Author: Ntonia
