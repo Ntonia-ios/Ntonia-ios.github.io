@@ -34,15 +34,14 @@ jobs:
         run: |
           set -euo pipefail
 
-          # 所有压缩索引均从同一份 Packages 生成。
+          # 所有压缩索引都从同一份 Packages 生成。
           dpkg-scanpackages -m debs /dev/null > Packages
 
-          # -n 不写入原文件名与时间戳。
           gzip -n -9 -c Packages > Packages.gz
           xz -9 -c Packages > Packages.xz
           bzip2 -9 -c Packages > Packages.bz2
 
-          # 验证压缩文件完整性及解压后的内容。
+          # 验证压缩文件完整性及解压内容。
           gzip -t Packages.gz
           xz -t Packages.xz
           bzip2 -t Packages.bz2
@@ -62,6 +61,9 @@ jobs:
           from email.utils import format_datetime
           from pathlib import Path
 
+          # 前缀为 10 个 U+200A 极细空格。
+          source_name = "\u200a" * 10 + "Ntonia"
+
           files = [
               "Packages",
               "Packages.gz",
@@ -77,8 +79,8 @@ jobs:
           ]
 
           lines = [
-              "Origin: Ntonia",
-              "Label: Ntonia",
+              f"Origin: {source_name}",
+              f"Label: {source_name}",
               "Suite: stable",
               "Version: 1.0",
               "Codename: stable",
@@ -90,14 +92,13 @@ jobs:
               ),
           ]
 
+          # 为四种索引文件生成完整大小和哈希值。
           for field, algorithm in algorithms:
               lines.append(field + ":")
               for filename in files:
                   data = Path(filename).read_bytes()
                   digest = hashlib.new(algorithm, data).hexdigest()
-                  lines.append(
-                      f" {digest} {len(data)} {filename}"
-                  )
+                  lines.append(f" {digest} {len(data)} {filename}")
 
           release = Path("Release")
           release.write_text(
@@ -105,30 +106,37 @@ jobs:
               encoding="utf-8",
           )
 
-          # 重新读取并验证 Release 记录的大小和校验值。
+          # 验证 Origin/Label 各有 10 个 U+200A。
+          release_text = release.read_text(encoding="utf-8")
+          for field in ("Origin", "Label"):
+              value = next(
+                  line[len(field) + 2:]
+                  for line in release_text.splitlines()
+                  if line.startswith(field + ": ")
+              )
+              assert value == source_name
+              assert value.count("\u200a") == 10
+
+          # 验证 Release 中每一项的大小和校验值。
           sections = dict(algorithms)
           current = None
           checked = 0
 
-          for line in release.read_text().splitlines():
+          for line in release_text.splitlines():
               if not line.startswith(" "):
-                  current = sections.get(
-                      line.removesuffix(":")
-                  )
+                  current = sections.get(line.removesuffix(":"))
                   continue
 
               if current:
                   digest, size, filename = line.split()
                   data = Path(filename).read_bytes()
                   assert len(data) == int(size), filename
-                  assert hashlib.new(
-                      current, data
-                  ).hexdigest() == digest, filename
+                  assert hashlib.new(current, data).hexdigest() == digest, filename
                   checked += 1
 
           assert checked == len(files) * len(algorithms)
-          print(release.read_text())
-          print("Release checksums verified.")
+          print(release_text)
+          print("Release checksums and 10 U+200A names verified.")
           PY
 
       - name: Commit repository files
