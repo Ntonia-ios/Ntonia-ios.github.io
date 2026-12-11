@@ -6,6 +6,9 @@ on:
       - main
     paths:
       - 'debs/**'
+      - 'Packages'
+      - 'Packages.*'
+      - 'Release'
       - '.github/workflows/build-repo.yml'
   workflow_dispatch:
 
@@ -61,7 +64,7 @@ jobs:
           from email.utils import format_datetime
           from pathlib import Path
 
-          # 前缀为 10 个 U+200A 极细空格。
+          # 名称前缀为 10 个 U+200A 极细空格。
           source_name = "\u200a" * 10 + "Ntonia"
 
           files = [
@@ -92,7 +95,7 @@ jobs:
               ),
           ]
 
-          # 为四种索引文件生成完整大小和哈希值。
+          # 为四种索引文件生成大小及哈希值。
           for field, algorithm in algorithms:
               lines.append(field + ":")
               for filename in files:
@@ -106,7 +109,7 @@ jobs:
               encoding="utf-8",
           )
 
-          # 验证 Origin/Label 各有 10 个 U+200A。
+          # 验证 Origin 和 Label 各包含 10 个 U+200A。
           release_text = release.read_text(encoding="utf-8")
           for field in ("Origin", "Label"):
               value = next(
@@ -117,7 +120,7 @@ jobs:
               assert value == source_name
               assert value.count("\u200a") == 10
 
-          # 验证 Release 中每一项的大小和校验值。
+          # 验证 Release 记录的每个文件大小与校验值。
           sections = dict(algorithms)
           current = None
           checked = 0
@@ -131,7 +134,9 @@ jobs:
                   digest, size, filename = line.split()
                   data = Path(filename).read_bytes()
                   assert len(data) == int(size), filename
-                  assert hashlib.new(current, data).hexdigest() == digest, filename
+                  assert hashlib.new(
+                      current, data
+                  ).hexdigest() == digest, filename
                   checked += 1
 
           assert checked == len(files) * len(algorithms)
